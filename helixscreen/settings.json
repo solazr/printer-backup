@@ -462,6 +462,7 @@
     "last_seen_version": 2
   },
   "ui": {},
+  "wifi_country": "TC",
   "wifi_country_last_seen": "GB",
   "wifi_enabled": true,
   "wifi_expected": true,
