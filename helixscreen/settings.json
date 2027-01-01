@@ -306,20 +306,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 1.978888888889104
+            "used_h": 2.0788888888891197
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 1.978888888889104
+            "used_h": 2.0788888888891197
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 1.978888888889104
+            "used_h": 2.0788888888891197
           }
         },
-        "total_h": 1.978888888889104
+        "total_h": 2.0788888888891197
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
