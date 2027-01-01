@@ -462,8 +462,8 @@
     "last_seen_version": 2
   },
   "ui": {},
-  "wifi_country": "AL",
-  "wifi_country_last_seen": "AL",
+  "wifi_country": "CH",
+  "wifi_country_last_seen": "CH",
   "wifi_enabled": true,
   "wifi_expected": true,
   "wizard_completed": true
